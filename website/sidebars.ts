@@ -298,6 +298,7 @@ const sidebars: SidebarsConfig = {
                   items: [
                     'user-guide/skills/bundled/productivity/productivity-airtable',
                     'user-guide/skills/bundled/productivity/productivity-google-workspace',
+                    'user-guide/skills/bundled/productivity/productivity-grounded-prd-loop',
                     'user-guide/skills/bundled/productivity/productivity-linear',
                     'user-guide/skills/bundled/productivity/productivity-maps',
                     'user-guide/skills/bundled/productivity/productivity-nano-pdf',
